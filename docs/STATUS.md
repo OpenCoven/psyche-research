@@ -1,4 +1,4 @@
-# Coven Research status and resumption record
+# Psyche Research status and resumption record
 
 Updated 2026-11-04. **Pilot NO-GO.** The user selected Vercel, with managed PostgreSQL required for durable hosted data. [PR #12](https://github.com/OpenCoven/psyche-research/pull/12) is merged; live main is d218b6bd2e72388fe00d928f465804c65e6ea306, tree c939a6cdcb9f3752f05ca1230da07bf19d38fb7c. Source integration was separately authorized and is complete. No Vercel project/domain, provider/region, monitored operator contact, spending cap, policy adoption, new persistent credentials, deployment or outreach has been authorized. Refresh live source/checks before using this checkpoint.
 
