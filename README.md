@@ -1,5 +1,7 @@
 # Psyche Research
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/fieldwork.svg" width="100%" alt="" />
+
 A bounded research publication for practical work with AI systems: experiments, replications, negative results, tools, datasets and evidence-supported ideas. Eligibility does not depend on affiliation, popularity, GitHub or payment. Publication follows human moderation for scope, completeness, rights, privacy, safety and abuse; it is not scientific peer review.
 
 **Pilot preparation, not launched.** This repository implements the local archive path. Intake defaults paused. Policies are drafts; hosted operation, actual-browser accessibility, operator ownership and pilot acceptance remain gates. Human scientific reviews and vouches are unavailable; reputation research is disabled and unimplemented. No real research, users or endorsements are seeded.
